@@ -40,3 +40,6 @@ Descobrir se as skills de design deixam visivelmente melhor uma página feita po
 
 ## Depois
 Os resultados (prints, `resultado.md` e recomendação) serão publicados na pasta `teste-skills-design/` deste repositório.
+
+## Referência
+Este teste nasceu do post de [@double_burger_2 no X](https://x.com/double_burger_2/status/2127367679514394754) (30/11/2026), que lista 17 repositórios open source para dar a agentes de front-end um "estúdio de UI/UX" gratuito. O que medimos aqui é se essa promessa se confirma na prática, com custo e evidência visual.
